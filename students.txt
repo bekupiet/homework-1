@@ -1,0 +1,6 @@
+101,Israel,Israeli,45
+    102,Sarit,Hadad,52
+    103,Moshe,Cohen,98
+    104,Noa,Kirel,60
+    105,Yossi,Levi,51
+    106,Dana,International,85
